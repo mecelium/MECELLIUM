@@ -1,0 +1,27 @@
+# Licencia y Marco de Propiedad Intelectual — Mecelium
+
+## Parte I: Licencia Pública (Creative Commons BY-NC-SA 4.0)
+Salvo que se indique lo contrario, los documentos, metodologías, marcos conceptuales y textos contenidos en este repositorio se ponen a disposición del público bajo los términos de la licencia **Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)**.
+
+Usted es libre de:
+* **Compartir:** copiar y redistribuir el material en cualquier medio o formato.
+* **Adaptar:** remezclar, transformar y construir a partir del material.
+
+Bajo las siguientes condiciones:
+* **Atribución (BY):** Debe dar crédito de manera adecuada, brindar un enlace a la licencia e indicar si se han realizado cambios.
+* **No Comercial (NC):** No puede hacer uso del material con propósitos comerciales sin autorización expresa.
+* **Compartir Igual (SA / Copyleft):** Si remezcla, transforma o crea a partir del material, debe distribuir su contribución bajo la misma licencia del original.
+
+Texto legal completo de referencia: https://creativecommons.org
+
+---
+
+## Parte II: Excepciones, Cesión Comercial y Gobernanza de Contribuciones
+
+### 1. Cesión Exclusiva a la B-Corp (Mecelium)
+No obstante la restricción No Comercial establecida en la Parte I, los autores fundadores y co-creadores otorgan una **cesión exclusiva de derechos de explotación comercial** a favor de la entidad **Mecelium (B-Corp)**, bajo los términos, proporciones y condiciones internas documentadas en la carpeta `04-incorporation/` y los acuerdos fundacionales vigentes. Ningún tercero podrá explotar comercialmente este acervo ni sus derivados sin acuerdo expreso con la entidad.
+
+### 2. Incorporación y Remuneración de Modificaciones de Terceros
+En virtud de la exclusividad comercial detentada por **Mecelium**, si un tercero desarrolla una modificación, extensión u obra derivada amparada en la licencia pública (`CC BY-NC-SA 4.0`) y **Mecelium** manifiesta interés en incorporarla a su operación, productos o servicios comerciales:
+* La integración comercial requerirá un acuerdo de cesión o licencia comercial específico con el autor de la modificación.
+* **Dicha modificación será remunerada**, estableciéndose su compensación de forma negociada entre las partes, pero siempre **sujeta a los parámetros de equidad, transparencia y escalas de gobernanza de Mecelium** (incluyendo los criterios de impacto y proporcionalidad del modelo 85/15).
